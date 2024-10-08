@@ -1,4 +1,4 @@
-## 1.4.1
+## 1.4.1 (October 9, 2024)
 ### Food Price Changes
 * Prices are now based on how much % of hunger Teardrop gets, multiplied by 10 (with an exception being Burnt Taco, Sleep Potion, Sour Lemon, Max Potion, and Cherry Pan)
 
@@ -27,7 +27,7 @@ Some achievement requirements has been made easier by decreasing the requirement
 * When downloading your save file, Now the file you will be downloading is "myTeardropEconomicCollapse.txt" instead of "myTeardrop.txt". This change was made due to myself downloading my own saves and don't want to mix up with original game.
 * Updated Credits
 
-## 1.4
+## 1.4 (October 7, 2024)
 * Foods, and Costumes are now locked behind levels
 * They are also reordered by levels
 ## 1.3
